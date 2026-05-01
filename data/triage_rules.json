@@ -1,0 +1,58 @@
+{
+  "rules": [
+    {
+      "if_contains": ["fever", "persistent cough", "anosmia", "loss of smell", "ageusia", "loss of taste"],
+      "action": "Isolate and test for COVID-19",
+      "reason": "These symptoms suggest a possible COVID-19 infection. Please isolate and get tested immediately."
+    },
+    {
+      "if_contains": ["chest pain", "shortness of breath", "confusion", "unconsciousness", "loss of vision", "slurred speech"],
+      "action": "Go to emergency",
+      "reason": "These symptoms may indicate a serious or life-threatening condition."
+    },
+    {
+      "if_contains": ["high fever", "stiff neck", "difficulty breathing", "rash with fever"],
+      "action": "Go to emergency",
+      "reason": "These are potential signs of meningitis, severe infection, or respiratory distress."
+    },
+    {
+      "if_contains": ["fever", "cough"],
+      "duration_more_than_days": 5,
+      "action": "Visit doctor soon",
+      "reason": "Persistent fever and cough may require medical evaluation."
+    },
+    {
+      "if_contains": ["vomiting", "diarrhea"],
+      "duration_more_than_days": 2,
+      "action": "Visit doctor soon",
+      "reason": "Dehydration or bacterial infection is possible if symptoms persist."
+    },
+    {
+      "if_contains": ["burning urination", "frequent urination", "lower back pain"],
+      "duration_more_than_days": 2,
+      "action": "Visit doctor soon",
+      "reason": "These may indicate a urinary or kidney infection."
+    },
+    {
+      "if_contains": ["sore throat", "mild fever", "runny nose"],
+      "duration_more_than_days": 5,
+      "action": "Visit doctor soon",
+      "reason": "Symptoms persisting more than 5 days may need treatment."
+    },
+    {
+      "if_contains": ["itchy eyes", "sneezing", "nasal congestion"],
+      "action": "Home care",
+      "reason": "Symptoms suggest allergies or mild cold, manageable at home."
+    },
+    {
+      "if_contains": ["body aches", "mild fever", "fatigue"],
+      "action": "Home care",
+      "reason": "Likely a mild viral infection — rest and fluids are sufficient."
+    },
+    {
+      "if_contains": ["itchy rash", "hives", "swelling"],
+      "action": "Home care",
+      "reason": "These may be minor allergic reactions manageable with antihistamines."
+    }
+  ]
+}

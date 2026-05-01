@@ -1,0 +1,177 @@
+{
+  "COVID-19": {
+    "what_is_it": "A viral infection caused by the coronavirus SARS-CoV-2.",
+    "how_it_spreads": "Primarily spread through respiratory droplets.",
+    "symptoms": ["Fever", "Dry cough", "Fatigue", "Loss of taste or smell"],
+    "self_care": "Isolate, rest, stay hydrated, monitor oxygen level.",
+    "see_doctor_if": "Shortness of breath, chest pain, or low oxygen saturation."
+  },
+  "Flu": {
+    "what_is_it": "A contagious viral infection that affects the respiratory system.",
+    "how_it_spreads": "Spread through droplets when coughing or sneezing.",
+    "symptoms": ["Fever", "Cough", "Body aches", "Fatigue"],
+    "self_care": "Rest, drink fluids, and use over-the-counter medicine for fever.",
+    "see_doctor_if": "High fever persists more than 3 days or breathing becomes difficult."
+  },
+  "Viral Pharyngitis": {
+    "what_is_it": "A viral infection that causes sore throat and discomfort.",
+    "how_it_spreads": "Spread by respiratory droplets or contact with contaminated surfaces.",
+    "symptoms": ["Sore throat", "Runny nose", "Mild fever"],
+    "self_care": "Gargle warm saltwater, rest, drink fluids.",
+    "see_doctor_if": "Severe throat pain or symptoms last longer than 5 days."
+  },
+  "Common Cold": {
+    "what_is_it": "A mild viral infection of the upper respiratory tract.",
+    "how_it_spreads": "Spread via droplets or touching contaminated surfaces.",
+    "symptoms": ["Runny nose", "Sneezing", "Mild cough"],
+    "self_care": "Rest, fluids, and nasal saline spray.",
+    "see_doctor_if": "Symptoms worsen after a week or cause high fever."
+  },
+  "Allergic Rhinitis": {
+    "what_is_it": "An allergic reaction causing sneezing and nasal symptoms.",
+    "how_it_spreads": "Not contagious. Triggered by pollen, dust, etc.",
+    "symptoms": ["Sneezing", "Itchy eyes", "Runny nose"],
+    "self_care": "Avoid allergens, use antihistamines.",
+    "see_doctor_if": "Symptoms interfere with daily life or persist for weeks."
+  },
+  "Viral Gastroenteritis": {
+    "what_is_it": "An intestinal infection causing vomiting and diarrhea.",
+    "how_it_spreads": "Often spread via contaminated food or surfaces.",
+    "symptoms": ["Nausea", "Vomiting", "Diarrhea", "Stomach cramps"],
+    "self_care": "Rest, oral rehydration, light diet.",
+    "see_doctor_if": "Severe dehydration or symptoms last more than 2 days."
+  },
+  "Food Poisoning": {
+    "what_is_it": "Illness caused by eating contaminated food.",
+    "how_it_spreads": "Caused by bacteria or toxins in food.",
+    "symptoms": ["Vomiting", "Stomach cramps", "Diarrhea"],
+    "self_care": "Fluids, rest, and avoid solid food for a few hours.",
+    "see_doctor_if": "Bloody stools or prolonged vomiting."
+  },
+  "Heart Attack (Red Flag)": {
+    "what_is_it": "A blockage in blood flow to the heart muscle.",
+    "how_it_spreads": "Not contagious. Caused by blocked arteries.",
+    "symptoms": ["Chest pain", "Shortness of breath", "Dizziness"],
+    "self_care": "None — this is a medical emergency.",
+    "see_doctor_if": "Immediately — call emergency services."
+  },
+  "Panic Attack": {
+    "what_is_it": "A sudden intense episode of fear or discomfort.",
+    "how_it_spreads": "Not contagious. Triggered by stress or anxiety.",
+    "symptoms": ["Chest tightness", "Rapid breathing", "Dizziness"],
+    "self_care": "Practice slow breathing, reassure yourself.",
+    "see_doctor_if": "If episodes are frequent or impair daily life."
+  },
+  "Meningitis (Red Flag)": {
+    "what_is_it": "Inflammation of brain or spinal cord coverings.",
+    "how_it_spreads": "Some types spread through close contact.",
+    "symptoms": ["Stiff neck", "Headache", "Fever"],
+    "self_care": "None — seek urgent care.",
+    "see_doctor_if": "Immediately — may be life-threatening."
+  },
+  "Dengue Fever": {
+    "what_is_it": "A mosquito-borne viral infection.",
+    "how_it_spreads": "Spread by Aedes mosquitoes.",
+    "symptoms": ["Fever", "Rash", "Joint pain"],
+    "self_care": "Rest, fluids, and paracetamol (not aspirin).",
+    "see_doctor_if": "Bleeding, vomiting, or severe abdominal pain."
+  },
+  "Chikungunya": {
+    "what_is_it": "A viral disease spread by mosquitoes.",
+    "how_it_spreads": "Via bites from infected mosquitoes.",
+    "symptoms": ["Fever", "Joint pain", "Rash"],
+    "self_care": "Rest, fluids, pain relief.",
+    "see_doctor_if": "Joint pain becomes severe or persistent."
+  },
+  "Mononucleosis": {
+    "what_is_it": "A viral infection also called mono or kissing disease.",
+    "how_it_spreads": "Via saliva — kissing, sharing utensils.",
+    "symptoms": ["Fatigue", "Sore throat", "Swollen lymph nodes"],
+    "self_care": "Rest, fluids, avoid sports (risk of spleen rupture).",
+    "see_doctor_if": "Severe fatigue or prolonged symptoms."
+  },
+  "HIV (early stage)": {
+    "what_is_it": "A virus that attacks the immune system.",
+    "how_it_spreads": "Spread via blood, sexual contact, childbirth.",
+    "symptoms": ["Fatigue", "Swollen glands", "Fever"],
+    "self_care": "Get tested, follow medical guidance.",
+    "see_doctor_if": "If exposed or symptoms are unexplained."
+  },
+  "Urinary Tract Infection (UTI)": {
+    "what_is_it": "Bacterial infection in the urinary system.",
+    "how_it_spreads": "Bacteria entering the urethra (not contagious).",
+    "symptoms": ["Burning urination", "Frequent urge", "Cloudy urine"],
+    "self_care": "Drink fluids, maintain hygiene.",
+    "see_doctor_if": "Symptoms persist or include fever."
+  },
+  "Kidney Infection": {
+    "what_is_it": "UTI that has spread to the kidneys.",
+    "how_it_spreads": "From bladder infection traveling upward.",
+    "symptoms": ["Back pain", "Fever", "Chills"],
+    "self_care": "Seek antibiotics promptly.",
+    "see_doctor_if": "Always — this requires urgent medical attention."
+  },
+  "Rheumatoid Arthritis": {
+    "what_is_it": "An autoimmune disease causing joint inflammation.",
+    "how_it_spreads": "Not contagious — immune system related.",
+    "symptoms": ["Joint pain", "Stiffness", "Fatigue"],
+    "self_care": "Gentle exercise, rest, anti-inflammatory meds.",
+    "see_doctor_if": "Persistent pain, joint swelling, or stiffness."
+  },
+  "Sinus Infection (Sinusitis)": {
+    "what_is_it": "Swelling of sinuses usually caused by infection.",
+    "how_it_spreads": "Often follows a cold or allergy flare-up.",
+    "symptoms": ["Facial pressure", "Nasal congestion", "Headache"],
+    "self_care": "Steam inhalation, nasal rinse, rest.",
+    "see_doctor_if": "Pain lasts more than 10 days or worsens."
+  },
+  "Pneumonia": {
+    "what_is_it": "Lung infection caused by bacteria or viruses.",
+    "how_it_spreads": "Through coughs or sneezes.",
+    "symptoms": ["Cough", "Fever", "Chest pain", "Difficulty breathing"],
+    "self_care": "Rest and fluids — antibiotics if bacterial.",
+    "see_doctor_if": "Breathing difficulty or high fever."
+  },
+  "Stroke (Red Flag)": {
+    "what_is_it": "Disruption of blood flow to part of the brain.",
+    "how_it_spreads": "Not contagious — caused by clot or bleeding.",
+    "symptoms": ["Sudden weakness", "Speech trouble", "Vision loss"],
+    "self_care": "None — call emergency immediately.",
+    "see_doctor_if": "Immediately — every second counts."
+  },
+  "Allergic Reaction": {
+    "what_is_it": "Immune response to harmless substances.",
+    "how_it_spreads": "Not contagious — triggered by allergens.",
+    "symptoms": ["Itchy rash", "Swelling", "Sneezing"],
+    "self_care": "Avoid allergen, use antihistamines.",
+    "see_doctor_if": "Breathing difficulty or swelling of face/lips."
+  },
+  "Tuberculosis": {
+    "what_is_it": "A bacterial lung infection.",
+    "how_it_spreads": "Airborne — from coughing or sneezing.",
+    "symptoms": ["Cough >2 weeks", "Night sweats", "Weight loss"],
+    "self_care": "Follow prescribed TB treatment.",
+    "see_doctor_if": "If exposed or symptoms appear."
+  },
+  "Scarlet Fever": {
+    "what_is_it": "A bacterial infection with rash, often after strep.",
+    "how_it_spreads": "Through respiratory droplets.",
+    "symptoms": ["Fever", "Sore throat", "Rash"],
+    "self_care": "Rest, fluids, antibiotics.",
+    "see_doctor_if": "Symptoms worsen or include difficulty swallowing."
+  },
+  "Acid Reflux": {
+    "what_is_it": "Stomach acid flows back into the food pipe.",
+    "how_it_spreads": "Not contagious.",
+    "symptoms": ["Heartburn", "Chest discomfort", "Regurgitation"],
+    "self_care": "Avoid spicy foods, eat small meals.",
+    "see_doctor_if": "Frequent episodes or pain at night."
+  },
+  "Dandruff": {
+    "what_is_it": "Flaking of the scalp skin.",
+    "how_it_spreads": "Not contagious — often due to skin type.",
+    "symptoms": ["Itchy scalp", "Flakes", "Dryness"],
+    "self_care": "Use anti-dandruff shampoo.",
+    "see_doctor_if": "Scalp becomes red or irritated."
+  }
+}
